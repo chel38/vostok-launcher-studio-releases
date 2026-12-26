@@ -1,6 +1,7 @@
 name: Улучшение / Suggestion
 description: Расскажите, чего не хватает. Не публикуйте секреты или личные данные.
 title: "[Улучшение] "
+labels: ["enhancement"]
 body:
   - type: textarea
     id: problem

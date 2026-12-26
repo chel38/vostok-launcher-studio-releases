@@ -1,6 +1,7 @@
 name: Ошибка / Bug
 description: Сообщите, что не работает. Не публикуйте секреты или личные данные.
 title: "[Ошибка] "
+labels: ["bug"]
 body:
   - type: input
     id: version
