@@ -1,0 +1,23 @@
+name: Ошибка / Bug
+description: Сообщите, что не работает. Не публикуйте секреты или личные данные.
+title: "[Ошибка] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Версия студии, Windows и тип сборки
+      placeholder: 2.6.0, Windows 11, portable
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Как повторить ошибку?
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Что произошло и чего вы ожидали?
+    validations:
+      required: true

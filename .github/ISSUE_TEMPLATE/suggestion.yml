@@ -1,0 +1,16 @@
+name: Улучшение / Suggestion
+description: Расскажите, чего не хватает. Не публикуйте секреты или личные данные.
+title: "[Улучшение] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Какую задачу трудно решить сейчас?
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Что вы предлагаете изменить?
+    validations:
+      required: true
