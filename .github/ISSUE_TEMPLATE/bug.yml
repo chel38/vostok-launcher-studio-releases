@@ -6,7 +6,7 @@ body:
     id: version
     attributes:
       label: Версия студии, Windows и тип сборки
-      placeholder: 2.6.0, Windows 11, portable
+      placeholder: Версия студии, Windows 11, portable
     validations:
       required: true
   - type: textarea
